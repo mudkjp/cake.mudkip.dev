@@ -20,7 +20,7 @@
 <div class="relative isolate min-h-svh overflow-clip font-sans">
     <DotMatrix />
 
-    <header class="mx-auto flex h-18 w-[90%] max-w-300 items-center justify-between text-[0.8125rem] sm:h-22 sm:text-[0.9375rem]">
+    <header class="mx-auto flex h-18 w-[90%] max-w-300 items-center justify-between text-[0.8125rem] select-none sm:h-22 sm:text-[0.9375rem]">
         <a href="/" class="flex text-[0.9375rem] font-bold sm:text-lg">
             <Brand />
         </a>

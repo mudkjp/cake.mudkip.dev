@@ -17,7 +17,7 @@
 
 <a
     {href}
-    class="inline-flex h-10 items-center justify-center gap-2 rounded-lg px-5 text-sm font-semibold transition motion-safe:hover:-translate-y-0.5 motion-safe:active:translate-y-0 sm:h-11 sm:px-6 sm:text-[0.9375rem] {styles[variant]}"
+    class="inline-flex h-10 items-center justify-center gap-2 rounded-lg px-5 text-sm font-semibold transition select-none motion-safe:hover:-translate-y-0.5 motion-safe:active:translate-y-0 sm:h-11 sm:px-6 sm:text-[0.9375rem] {styles[variant]}"
 >
     {@render children()}
 </a>

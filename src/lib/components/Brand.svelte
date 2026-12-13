@@ -6,6 +6,7 @@
     <img
         src="/cake.png"
         alt=""
+        draggable="false"
         class="[image-rendering:pixelated]"
         style:width={iconSize}
         style:height={iconSize}

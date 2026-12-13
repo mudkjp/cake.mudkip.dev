@@ -19,7 +19,7 @@
 </script>
 
 <div
-    class="mt-[clamp(3rem,6.5svh,5rem)] w-full max-w-250 perspective-[1600px]"
+    class="mt-[clamp(3rem,6.5svh,5rem)] w-full max-w-250 select-none perspective-[1600px]"
     role="presentation"
     class:lit
     style:--x={`${x * 100}%`}
@@ -45,6 +45,7 @@
             width="2560"
             height="1371"
             class="w-full"
+            draggable="false"
             alt="Minecraft Java Edition main menu with a dirt background and the Mods button"
             fetchpriority="high"
         />
