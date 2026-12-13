@@ -1,14 +1,8 @@
 @import "tailwindcss";
+@import "@fontsource-variable/inter";
 
 @theme {
-    --font-sans: ui-sans-serif, system-ui, sans-serif;
-
-    --color-background: #1A1A1A;
-    --color-foreground: #AAAAAA;
-    --color-selection: #3F3F3F;
-    --color-card: #2A2A2A;
-    --color-border: #777777;
-    --color-link: #7788FF;
+    --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
 }
 
 html {
@@ -16,5 +10,18 @@ html {
 }
 
 ::selection {
-    background: var(--color-selection);
+    color: black;
+    background: var(--color-neutral-200);
+}
+
+:focus-visible {
+    outline: 2px solid var(--color-neutral-300);
+    outline-offset: 5px;
+}
+
+@layer components {
+    .action {
+        @apply inline-flex h-10 items-center justify-center gap-2 rounded-lg px-5 text-sm font-semibold transition sm:h-11 sm:px-6 sm:text-[0.9375rem];
+        @apply motion-safe:hover:-translate-y-0.5 motion-safe:active:translate-y-0;
+    }
 }
