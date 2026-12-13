@@ -1,5 +1,8 @@
 <script lang="ts">
     import { ArrowDownTray, ArrowUpRight, Icon } from "@xylightdev/svelte-hero-icons";
+    import Button from "#lib/components/button.svelte";
+    import Brand from "#lib/components/Brand.svelte";
+    import NavLink from "#lib/components/NavLink.svelte";
     import DotMatrix from "./DotMatrix.svelte";
     import GameWindow from "./GameWindow.svelte";
 
@@ -18,17 +21,14 @@
     <DotMatrix />
 
     <header class="mx-auto flex h-18 w-[90%] max-w-300 items-center justify-between text-[0.8125rem] sm:h-22 sm:text-[0.9375rem]">
-        <a href="/" class="flex items-center gap-2 text-[0.9375rem] font-bold sm:text-lg">
-            <img src="/cake.png" width="128" height="128" alt="" class="size-[1.0625em] [image-rendering:pixelated]" />
-            Cake Client
+        <a href="/" class="flex text-[0.9375rem] font-bold sm:text-lg">
+            <Brand />
         </a>
 
         <nav aria-label="Main" class="flex items-center gap-3 font-medium text-neutral-400 sm:gap-5">
-            <a class="hidden text-white sm:block" aria-current="page" href="#">Overview</a>
-            <a class="transition-colors hover:text-white" href="#">Changelog</a>
-            <a class="flex items-center gap-1 transition-colors hover:text-white" href="#">
-                Support <Icon src={ArrowUpRight} size={16} mini />
-            </a>
+            <NavLink href="#" current class="max-sm:hidden">Overview</NavLink>
+            <NavLink href="#">Changelog</NavLink>
+            <NavLink href="#" icon={ArrowUpRight}>Support</NavLink>
         </nav>
     </header>
 
@@ -42,16 +42,16 @@
         </p>
 
         <div class="mt-7 flex gap-3 sm:mt-8 sm:gap-4">
-            <a class="action bg-white text-black hover:bg-neutral-200" href="{repository}/releases">
+            <Button href="{repository}/releases">
                 <Icon src={ArrowDownTray} size={18} mini />
                 Download
-            </a>
-            <a class="action border border-white/15 bg-[#111] hover:border-white/30 hover:bg-neutral-900" href={repository}>
+            </Button>
+            <Button href={repository} variant="secondary">
                 <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M12 .297a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.23c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.24 3.22c0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.57A12 12 0 0 0 12 .297Z" />
                 </svg>
                 GitHub
-            </a>
+            </Button>
         </div>
 
         <GameWindow />

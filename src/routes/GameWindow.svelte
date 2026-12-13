@@ -1,5 +1,6 @@
 <script lang="ts">
     import { ArrowsPointingOut, Icon, Minus, XMark } from "@xylightdev/svelte-hero-icons";
+    import Brand from "#lib/components/Brand.svelte";
 
     let lit = $state(false);
     let x = $state(0.5);
@@ -32,8 +33,7 @@
 >
     <figure class="pointer-events-none relative overflow-hidden rounded-xl bg-neutral-900 ring-1 ring-white/15">
         <figcaption class="flex h-8 items-center gap-2 px-3 text-xs font-medium text-neutral-200 sm:h-10 sm:px-4 sm:text-[0.8125rem]">
-            <img src="/cake.png" width="16" height="16" alt="" class="[image-rendering:pixelated]" />
-            Cake Client
+            <Brand iconSize="16px" />
             <span aria-hidden="true" class="ml-auto flex items-center gap-5 text-neutral-400 sm:gap-7">
                 <Icon src={Minus} size={14} mini />
                 <Icon src={ArrowsPointingOut} size={11} mini />

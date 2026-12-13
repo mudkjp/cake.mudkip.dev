@@ -18,10 +18,3 @@ html {
     outline: 2px solid var(--color-neutral-300);
     outline-offset: 5px;
 }
-
-@layer components {
-    .action {
-        @apply inline-flex h-10 items-center justify-center gap-2 rounded-lg px-5 text-sm font-semibold transition sm:h-11 sm:px-6 sm:text-[0.9375rem];
-        @apply motion-safe:hover:-translate-y-0.5 motion-safe:active:translate-y-0;
-    }
-}
