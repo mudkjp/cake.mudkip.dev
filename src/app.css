@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+    --font-sans: ui-sans-serif, system-ui, sans-serif;
+
+    --color-background: #1A1A1A;
+    --color-foreground: #AAAAAA;
+    --color-selection: #3F3F3F;
+    --color-card: #2A2A2A;
+    --color-border: #777777;
+    --color-link: #7788FF;
+}
+
+html {
+    color-scheme: dark;
+}
+
+::selection {
+    background: var(--color-selection);
+}
