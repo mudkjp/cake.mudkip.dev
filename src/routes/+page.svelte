@@ -4,10 +4,14 @@
     import GameWindow from "./GameWindow.svelte";
 
     const repository = "https://github.com/mudkjp/cake-client";
+    const subheading = "The lightweight Minecraft mod your game needs.";
 </script>
 
 <svelte:head>
-    <meta name="description" content="Cake Client is a lightweight Minecraft mod for Fabric with a customizable HUD, visual controls, and replay clips." />
+    <meta name="description" content={subheading} />
+    <meta property="og:title" content="Cake Client" />
+    <meta property="og:description" content={subheading} />
+    <meta name="twitter:description" content={subheading} />
 </svelte:head>
 
 <div class="relative isolate min-h-svh overflow-clip font-sans">
@@ -34,7 +38,7 @@
         </h1>
 
         <p class="mt-4 rounded-full bg-black px-3 text-lg font-[450] text-balance text-neutral-300/85 sm:text-xl">
-            The lightweight Minecraft mod your game needs.
+            {subheading}
         </p>
 
         <div class="mt-7 flex gap-3 sm:mt-8 sm:gap-4">
