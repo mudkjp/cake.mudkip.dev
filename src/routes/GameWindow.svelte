@@ -1,5 +1,5 @@
 <script lang="ts">
-    import { Minus, Square, X } from "@lucide/svelte";
+    import { ArrowsPointingOut, Icon, Minus, XMark } from "@xylightdev/svelte-hero-icons";
 
     let lit = $state(false);
     let x = $state(0.5);
@@ -35,9 +35,9 @@
             <img src="/cake.png" width="16" height="16" alt="" class="[image-rendering:pixelated]" />
             Cake Client
             <span aria-hidden="true" class="ml-auto flex items-center gap-5 text-neutral-400 sm:gap-7">
-                <Minus size={14} />
-                <Square size={11} />
-                <X size={15} />
+                <Icon src={Minus} size={14} mini />
+                <Icon src={ArrowsPointingOut} size={11} mini />
+                <Icon src={XMark} size={15} mini />
             </span>
         </figcaption>
         <img

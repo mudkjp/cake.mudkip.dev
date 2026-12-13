@@ -1,5 +1,5 @@
 <script lang="ts">
-    import { ArrowUpRight } from "@lucide/svelte";
+    import { ArrowDownTray, ArrowUpRight, Icon } from "@xylightdev/svelte-hero-icons";
     import DotMatrix from "./DotMatrix.svelte";
     import GameWindow from "./GameWindow.svelte";
 
@@ -27,7 +27,7 @@
             <a class="hidden text-white sm:block" aria-current="page" href="#">Overview</a>
             <a class="transition-colors hover:text-white" href="#">Changelog</a>
             <a class="flex items-center gap-1 transition-colors hover:text-white" href="#">
-                Support <ArrowUpRight size={16} aria-hidden="true" />
+                Support <Icon src={ArrowUpRight} size={16} mini />
             </a>
         </nav>
     </header>
@@ -43,9 +43,7 @@
 
         <div class="mt-7 flex gap-3 sm:mt-8 sm:gap-4">
             <a class="action bg-white text-black hover:bg-neutral-200" href="{repository}/releases">
-                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M10 2h4a1 1 0 0 1 1 1v6h3a1 1 0 0 1 .7 1.7l-6 6a1 1 0 0 1-1.4 0l-6-6A1 1 0 0 1 6 9h3V3a1 1 0 0 1 1-1ZM3 15a1 1 0 0 1 1 1v3h16v-3a1 1 0 0 1 2 0v4a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1Z" />
-                </svg>
+                <Icon src={ArrowDownTray} size={18} mini />
                 Download
             </a>
             <a class="action border border-white/15 bg-[#111] hover:border-white/30 hover:bg-neutral-900" href={repository}>
